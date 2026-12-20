@@ -1,0 +1,8 @@
+{
+  "pipeline": "orders_daily",
+  "owner": "data-platform",
+  "retries": 2,
+  "enabled": true,
+  "sources": ["orders", "customers"],
+  "tags": {"env": "dev", "tier": "gold"}
+}

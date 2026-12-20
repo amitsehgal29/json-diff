@@ -1,0 +1,9 @@
+{
+  "pipeline": "orders_daily",
+  "owner": "analytics",
+  "retries": 3,
+  "enabled": true,
+  "sources": ["orders", "customers", "payments"],
+  "tags": {"env": "prod", "region": "eu"},
+  "schedule": "0 2 * * *"
+}
